@@ -1,0 +1,533 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.botao-wp{
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+}
+.botao-wp img{
+    width: 40px;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 4%;
+}
+
+h1{
+    font-size: 43px;
+    color: #fff;
+    font-family: Calibri, sans-serif;
+    font-weight: 550;
+}
+
+
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+}
+
+header nav.menu{
+    display: flex;
+    text-align: center;
+}
+
+header nav.menu ul{
+    display: flex;
+    list-style: none;
+}
+
+header nav.menu ul li{
+    padding: 40px 4%;
+}
+
+header nav.menu ul li a{
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: Calibri, Arial;
+    font-weight: 600;
+}
+
+header nav ul li a:hover{
+    border-bottom: 1px solid  #fff;
+    transition: .2s;
+    cursor: pointer;
+}
+
+
+/*Menu mobile*/
+.btn-abrir-menu img{
+    display: none;
+}
+
+.menu-mobile.abrir-menu{
+    width: 70%;
+}
+
+.menu-mobile.abrir-menu ~ .overlay-menu{
+ display: block;
+}
+
+.menu-mobile{
+    background-color: #081570;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 99999;
+    width: 0%;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.menu-mobile.btn-fechar{
+    padding: 20px 5%;
+}
+
+.menu-mobile.btn-fechar img{
+    color: #fff;
+    font-size: 40px;
+}
+
+.menu-mobile nav ul{
+    text-align: right;
+    list-style: none;
+}
+
+.menu-mobile nav ul li a{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 550;
+    padding: 20px 4%;
+    display: block;
+    text-decoration: none;
+}
+
+.menu-mobile nav ul li a:hover{
+    background: #171745;
+    color: #fff;
+}
+
+.menu-mobile nav ul li img{
+    width: 30px;
+}
+
+.overlay-menu{
+    background-color: #000000a7;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 888;
+    display: none;
+}
+
+/*FIM NAV*/
+
+/*FIM btn contaxto*/
+
+/*Estilo MAIN*/
+section.topo-site{
+    background-image: /*linear-gradient(to left,#262999,transparent),*/ url(/assets/img/top3);
+    height: 98vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    color: #fff;
+}
+.topo-site .interface{
+    display: flex;
+    align-items: center;
+    height: 100%;    
+}
+
+.topo-site .txt-topo{
+    margin-top: 3%;
+}
+
+.topo-site .txt-topo h2{
+    font-size: 3em;
+    font-family: Helvetica;
+    line-height: 60px;
+    font-weight: 600;
+    transition: .2s; 
+}
+
+.topo-site .txt-topo h2 span{
+    display: flex;
+    flex-direction: column;
+}
+/*BUTTON*/
+.txt-topo button{
+    border: none;
+    padding: 14px 5%;
+    border-radius: 25px;
+    background: #ffff;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.txt-topo button:hover{
+    color: #fff;
+    background-color: #262864;
+    transform: scale(1.1);
+}
+
+@keyframes txt{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.topo-site .txt-topo p,
+.topo-site .txt-topo h2,.txt-topo button{
+    transform: translateY(60px);
+    opacity: 0;
+    animation: txt .5s ease-in-out .7s forwards;
+}
+
+.topo-site .txt-topo p,
+.txt-topo button,
+.topo-site .txt-topo h1{
+    animation-delay: 1s;
+}
+
+.topo-site .txt-topo h1 span{
+    display: block;
+    font-weight: 600;
+}
+
+.topo-site .interface .txt-topo p{
+    padding: 20px 1%;
+    font-size: 19px;
+    font-family: Calibri, sans-serif;
+    font-weight: 500;
+    color: #fff;
+    margin: 0 auto;
+}
+
+.topo-site .txt-topo p span{
+    display: block;
+}
+
+
+/* Estilo container*/
+section.container{
+    display: flex;
+    padding: 4% 0;
+}
+section.container img{
+    max-width: 470px;
+}
+.container .flex{
+    display: flex;
+    gap: 40px;
+    flex-direction: row;
+}
+.flex .txt-main h2{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 8px 0px;
+    font-size: 36px;
+    font-weight: 600;
+    color: #262999;
+}
+
+.flex .txt-main p{
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 27px;
+}
+
+/*=============Animacao==============*/
+
+section.container img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar{
+    0%{
+        top: 0;
+        
+    }
+    100%{
+        top: 30px;
+    }
+}
+
+/* FIM Animacao*/
+
+/*========== section Sobre =========*/
+section.sobre{
+    padding: 70px 2%;
+}
+
+.sobre .flex{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.sobre .flex img{
+    max-width: 400px;
+}
+
+.flex .txt-sobre{
+    display: flex;
+    color: #4f4c4c;
+}
+.flex .txt-sobre p{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 38px;
+    text-align: justify;
+}
+/*========= FIM Section Sobre ===========*/
+
+/*=== ATACHI FUNDO ==*/
+
+section.atachi{
+    background-image: linear-gradient(to left,#0c16d0,transparent), url(/assets/img/tp4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 400px;
+}
+/*========FIM ATACHI ======*/
+
+/*====== SECTION FAQ =======*/
+.perguntas{
+    background-size: cover;
+    padding: 5%;
+    display: flex;
+    gap: 80px;
+}
+
+.perguntas p{
+    max-width: 350px;
+    border-radius: 50%;
+    border: none;
+}
+
+.img-faq{
+    padding: 35px;
+    width: 20px;
+}
+
+.faq .h6{
+    font-size: 33px;
+    font-family: Calibri, Arial;
+    font-weight: 600;
+}
+
+.faq li{
+    width: 90%;
+    margin-bottom: 12px;
+    list-style: none;
+}
+
+.faq li label{
+    padding: 12px 0px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.faq li label span{
+    display: inline-block;
+    padding: 8px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.faq li label::before{
+    content: '+';
+    margin-right: 10px;
+    font-size: 24px;
+}
+.faq input[type=radio]{
+    display: none;
+}
+
+.faq .resposta{
+    color: #535353;
+    padding: 0px 14px;
+    background-color: #fff;
+    line-height: 32px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .5s, padding .5s;
+}
+
+.faq input[type=radio]:checked +label + .resposta{
+    max-height: 100px;
+    padding: 10px 10px 20px;
+}
+
+.faq input[type=radio]:checked +label span{
+    background-color: #0c16d0;
+    transition: 1s;
+}
+
+
+.faq input[type=radio]:checked +label::before{
+    content: '-';
+}
+
+/*====== FIM FAQ ======*/
+
+/*==== CONTACTO ==*/
+section.contacto{
+    margin-top: 5%;
+    padding: 60px 5%;
+    box-shadow: 0 0 23px 1px #ccc;
+    background: #F1F1F1;
+}
+
+.contacto .interface h6{
+    color: #252894;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.txt-h6{
+    padding: 20px;
+    font-family: Arial, Calibri;   
+}
+
+.contacto .interface .flex{
+    box-shadow: 0px 0px 14px 4px #084298;
+    padding: 70px 4px;
+    border-radius: 90px;
+    
+}
+.contacto .interface .flex{
+    display: flex;
+    justify-content: center;
+}
+
+.flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.flex img{
+    max-width: 300px;
+}
+
+
+form{
+    width: 75%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 50px;
+}
+
+.contacto .flex form input{
+    width: 100%;
+    background-color: #fff;
+    border: 0; 
+    outline: 0;
+    padding: 10px 15px;
+    border-radius: 15px;
+    color: #000;
+    font-size: 18px;
+}
+
+form input::placeholder{
+    color: #084298;
+}
+form input, textarea{    
+    width: 100%;
+    background-color: #fff;
+    border: 0; 
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #000;
+    font-size: 18px;
+}
+
+form textarea{
+    resize:none;
+    max-height: 100px;
+}
+
+.contacto .flex form .btn-enviar input{
+    width: 100px;
+    background-color: #252894;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+form .btn-enviar input{
+    width: 120px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+
+}
+
+form .btn-enviar input:hover{
+    color: #000;
+    background: white;
+}
+/*=== FIM CONTACTO ===*/
+
+/*========== FIM MAIN ==========*/
+
+/*====== Footer =======*/
+
+
+
+footer{
+    background-image: linear-gradient(to left,#42424a,transparent), url(/assets/img/tp-site.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 80px;
+}
+
+.rodape p{
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 20px;
+}

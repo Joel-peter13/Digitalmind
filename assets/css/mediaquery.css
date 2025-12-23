@@ -1,0 +1,210 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width:768px){
+    .menu ul li a img{
+        display: none;
+    }
+
+    nav.menu ul li a{
+        display: none;
+    }
+
+    .btn-abrir-menu img{
+        display: block;
+        width: 30px;
+    }
+
+    .btn-fechar img{
+        color: #fff;
+        width: 27px;
+    }
+}
+
+@media screen and (max-width:768px){
+    nav.menu ul li a{
+        display: none;
+    }
+
+    .btn-abrir-menu img{
+        display: block;
+        width: 30px;
+        cursor: pointer;
+    }
+
+    .btn-fechar img{
+        color: #fff;
+        width: 30px;
+        cursor: pointer;
+    }
+}
+
+/*TOPO SITE*/
+@media screen and (max-width:968px){
+
+    section.topo-site{
+        width: 100%;
+        height: 106vh;
+        padding-top: 35%;
+    }
+
+    .topo-site .txt-topo {
+        margin-bottom: 23%;
+    }
+
+    .topo-site .txt-topo h2{
+        font-size: 1.7rem;
+        font-family: Helvetica;
+        line-height: 45px;
+        font-weight: 560;
+        transition: .2s; 
+    }
+
+    .topo-site .txt-topo h2 span{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .topo-site .txt-topo p{
+        margin-bottom: 20%;
+        padding: 20px 1%;
+        font-size: 18px;
+        font-family: Calibri, sans-serif;
+        font-weight: 650;
+        color: #fff;
+    }
+
+    .txt-topo p{
+        margin-bottom: 20%;
+    }
+
+    .topo-site .txt-topo p span{
+        display: block;
+    }
+
+    /*BUTTON TOPO SITE*/
+    .txt-topo button{
+        margin-bottom: 6%;
+        border: none;
+        padding: 15px 3%;
+        border-radius: 25px;
+        background: #ffff;
+        font-size: 14px;
+        font-weight: 700;
+        color: #000;
+        cursor: pointer;
+        transition: .5s;
+    }
+}
+
+@media screen and (max-height:700px) {
+    
+}
+
+/* FIM HEDAER*/
+
+@media screen and (max-width:968px) {
+/* Estilo container*/
+
+    section.container{
+        display: flex;
+        padding: 4% 0;
+        
+    }
+
+    section.container img{
+        width: 100%;
+    }
+    .container .flex{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .flex .txt-main h2{
+        display: flex;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 8px 0px;
+        font-size: 36px;
+        font-weight: 600;
+        color: #262999;
+    }
+
+    .flex .txt-main p{
+        font-family: Calibri, Arial, Helvetica, sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        text-align: justify;
+        line-height: 27px;
+        letter-spacing: 1px;
+    }
+}
+
+/*SECTOR SOBRE*/
+
+@media screen and (max-width: 768px){    
+
+    .sobre .flex{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sobre .flex img{
+        width: 400%;
+    }
+}
+
+/*SECTOR ATACHI FUNDO*/
+@media screen and (max-width: 878px){
+    
+    section.atachi{
+        background-image:linear-gradient(to left,#0c16d0),url(./img/tp4.jpg);
+        height: 300px;
+    }
+    
+}
+
+/*====== SECTION FAQ =======*/
+
+@media screen and (max-width:1060px) {
+    
+    .perguntas{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .img-faq{
+        padding: 35px;
+        width: 20px;
+    }
+
+    .faq .h6{
+        font-size: 33px;
+        font-family: Calibri, Arial;
+        font-weight: 600;
+    }
+}
+
+
+/*========= Responsividade*/
+@media screen and (max-width: 960px){
+    
+    footer{
+        background-image: linear-gradient(to left,#000,transparent), url(../img/tp-site.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        height: 155px;
+    }
+    
+    footer.rodape{
+        display: flex;
+        flex-direction: column;
+    }
+
+
+}
+/*======FIM Footer =====*/
