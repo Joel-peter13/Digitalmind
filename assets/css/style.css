@@ -145,7 +145,7 @@ header nav ul li a:hover{
 
 /*Estilo MAIN*/
 section.topo-site{
-    background-image: /*linear-gradient(to left,#262999,transparent),*/ url(/assets/img/top3);
+    background-image: linear-gradient(to left,#262999,transparent), url(/assets/img/tp3.jpg);
     height: 98vh;
     width: 100%;
     background-repeat: no-repeat;
